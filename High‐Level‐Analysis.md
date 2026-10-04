@@ -1,5 +1,5 @@
 
-<html><head></head><body><h1>High-Level Analysis</h1>
+<html><head></head><body>
 <h2>Overview</h2>
 <p>PlayNYU is a web platform for NYU intramural sports. Verified NYU students keep a persistent player profile, join or request placement on teams, see schedules and athletic facilities on a map, and follow scores and standings across seasons. League Admins configure sports and seasons, schedule matches, and moderate. Team chat, direct messages, and match comments are MLP-priority social features. The system is a single Django application with a PostgreSQL database.</p>
 <h2>Context Diagram</h2>
