@@ -26,11 +26,18 @@ League Admin | Full organizer | Configure sports, seasons, divisions, facilities
 
 <p>Every other epic depends on verified users, roles, and profiles existing, so this epic is built first.</p>
 
-<p>Users (NYU students) can register on the platform by providing their NYU ID / email and a password. After registration, the account remains <strong>unverified</strong> by default. The system clearly displays a message asking the user to “Please use your NYU ID”. A League Admin reviews the account and can mark it as <strong>verified</strong>. Once verified, the user can create and edit their player profile.</p>
+<p><strong>Registration &amp; Verification Flow:</strong></p>
+<ul>
+  <li>Users must register using a valid NYU email / NYU ID.</li>
+  <li>If a user tries to register with a non-NYU email, the system shows the message: <strong>“Please use your NYU ID”</strong>.</li>
+  <li>When a user enters an NYU email, a confirmation email is sent to that NYU address.</li>
+  <li>The user must click the confirmation link in the email to verify their account.</li>
+  <li>If the NYU email is fake or invalid, they will never receive the confirmation email, so the account remains unverified and cannot be used.</li>
+  <li>Only legitimate NYU emails can successfully complete registration and become verified users.</li>
+  <li>Once verified, the user can create and edit their player profile.</li>
+</ul>
 
-<p>The system also checks whether an account with the same NYU ID already exists and shows an appropriate message (this part is planned but not fully implemented yet).</p>
-
-<h2>User Stories for E1</h2>
+<h3>User Stories for E1</h3>
 
 <p><strong>Registration &amp; Login</strong></p>
 <ul>
@@ -41,9 +48,9 @@ League Admin | Full organizer | Configure sports, seasons, divisions, facilities
 
 <p><strong>Verification Flow</strong></p>
 <ul>
-  <li>As a registered user, I want my account to remain unverified by default so that only legitimate NYU students can fully use the platform.</li>
-  <li>As a user, I want the system to clearly show that my account is still unverified and display the message “Please use your NYU ID” so I understand what is required.</li>
-  <li>As a League Admin, I want to review a user’s account and mark it as verified so that the user becomes a fully active player on the platform.</li>
+  <li>As a user, I want the system to reject non-NYU emails and show the message “Please use your NYU ID” so that only NYU students can register.</li>
+  <li>As a user, I want to receive a confirmation email at my NYU address so that I can verify my account.</li>
+  <li>As a user, I want my account to remain unverified until I click the confirmation link in the email, so that only legitimate NYU emails can complete registration.</li>
 </ul>
 
 <p><strong>Profile Management</strong></p>
