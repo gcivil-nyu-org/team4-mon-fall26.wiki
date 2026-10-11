@@ -39,6 +39,13 @@ League Admin | Full organizer | Configure sports, seasons, divisions, facilities
 
 <h3>User Stories for E1</h3>
 
+<p><strong>Edit Profile</strong></p>
+<ul>
+  <li>As a verified user, I want to edit my profile information so that my details stay accurate and up to date.</li>
+  <li>As a verified user, I want to see why my update was rejected and know that nothing was saved so that I can fix the problem.</li>
+  <li>As a verified user, I want to correct my details and submit again after a rejection so that I can finish my update without starting over.</li>
+</ul>
+
 <p><strong>Registration &amp; Login</strong></p>
 <ul>
   <li>As a new NYU student, I want to create an account by providing my NYU ID and password so that I can access PlayNYU.</li>
