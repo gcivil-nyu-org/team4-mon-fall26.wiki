@@ -12,5 +12,8 @@
 A verified user opens Edit Profile. The server checks that they are signed in and own the profile, loads the current values from the database and shows the edit form. The user changes their details and submits. If validation fails, the update is rejected: errors are shown and nothing is saved. The user corrects the values and resubmits. When validation passes, the changes are saved in the database and the user is redirected to their profile page, which shows the update. Solid arrows are requests and dashed arrows are responses.
 
 ## E1-3 Matchmaking Reads Game Profile
+<img width="2616" height="1510" alt="03-matchmaking-reads-profile (1)" src="https://github.com/user-attachments/assets/8aec6cdc-6f87-448f-92d1-632c1603baca" />
+When a player clicks “Find random match,” the Browser UI sends a request to Matchmaking, which doesn’t read the database itself and instead asks the Profile Service for the player’s game profile. The Profile Service looks it up in the Database and owns the rule for whether the profile is ready for play. If the game profile exists and is complete, it returns the profile and Matchmaking adds the player to the matching queue (202). If the profile is missing or incomplete, the Profile Service returns ProfileIncomplete and Matchmaking responds with a 409 telling the player to create their game profile first, with a link to the edit page. Matchmaking only decides what to do with the answer, while the Profile Service owns the profile data and readiness check.
+
 
 ## E1-4 Team Captain Adds a Player
