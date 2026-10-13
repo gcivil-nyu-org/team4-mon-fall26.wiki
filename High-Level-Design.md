@@ -6,6 +6,10 @@
 
 ## E1-1 View Profile
 
+<img width="764" height="586" alt="View Profile sequence diagram" src="https://github.com/user-attachments/assets/62c1b6b9-f0c5-403c-9dc9-8d8c5ee9ffbf" />
+
+A registered user opens their profile page, and the client requests the profile for the currently signed-in user from the Profile Service. The service validates the session and looks up that user's profile in the database. If a profile exists, the service returns the saved profile data and the client displays it. If no profile exists, the service returns a “Profile not found” response, and the client displays a missing-profile message with an option to create a profile. Solid arrows in the diagram represent requests; dashed arrows represent responses.
+
 ## E1-2 Edit Profile
 <img width="869" height="698" alt="Example_Daiagram" src="https://github.com/user-attachments/assets/072f32f8-e501-4ebc-a8d2-f07530e5a5bd" />
 
