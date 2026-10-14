@@ -1,4 +1,4 @@
-# High Level Design: E1 Register, Verify & Manage Profiles
+
 
 ## Context
 
