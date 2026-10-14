@@ -1,6 +1,23 @@
 # High Level Design: E1 Register, Verify & Manage Profiles
 
 ## Context
+## Context
+
+PlayNYU is a web platform for NYU intramural sports, built as a single Django application. This design covers Epic E1 (Accounts, Verification & Profiles), which every other epic depends on, because users must be verified and have a profile before they can join teams or play matches. The flows below show how a user registers and verifies with an NYU email, views and edits a profile, how matchmaking checks a player's game profile, and how a team captain adds a player.
+
+The diagrams use the same components throughout:
+
+| Component | Responsibility |
+|---|---|
+| Registered / Verified User | A student with an NYU account. Every verified user is a Casual Player first. |
+| Client-side Pages | Browser pages (profile, edit profile, matchmaking) that send requests and display results. |
+| Server-side Profile Service | Validates the session, owns profile and game profile data, and decides whether a game profile is complete. |
+| Server-side Matchmaking Service | Validates the session, asks the Profile Service for the game profile, and manages the matching queue. |
+| Server-side Registration Service | Checks NYU email, creates unverified accounts, and verifies them from the email link. |
+| Back-end Database | Stores users, profiles and game profiles. The specific database technology is not yet decided. |
+| Email Service (SMTP) | Sends the confirmation email to the user's NYU address. |
+
+In every diagram, solid arrows represent requests and dashed arrows represent responses.
 
 ## Register and Verify
 
