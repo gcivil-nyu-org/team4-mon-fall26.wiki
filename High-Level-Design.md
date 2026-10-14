@@ -22,3 +22,26 @@ A registered user clicks "Find random match," and the client sends a match reque
 
 
 ## E1-4 Team Captain Adds a Player
+
+## User Stories
+
+### E1-1 View Profile
+
+- As a verified user, I want to open my profile page and see my saved details so that I can check what captains and other players see.
+- As a verified user who has not created a profile yet, I want to see a "Profile not found" message with a Create Profile option so that I know what to do next.
+- As a verified user, I want my profile to load only when I am signed in so that my information stays private.
+
+### E1-2 Edit Profile
+
+- As a verified user, I want to edit my profile information so that my details stay accurate and up to date.
+- As a verified user, I want to see why my update was rejected and know that nothing was saved so that I can fix the problem.
+- As a verified user, I want to correct my details and submit again after a rejection so that I can finish my update without starting over.
+- As a verified user, I want to be redirected to my profile page after a successful save so that I can see my changes right away.
+
+### E1-3 Matchmaking Reads Game Profile
+
+- As a verified player, I want to click "Find random match" and be added to the matching queue when my game profile is complete so that I can start looking for a match.
+- As a verified player with a missing or incomplete game profile, I want to be told to create my game profile first, with a link to the edit page, so that I can fix it and try again.
+- As a team, I want the Profile Service to be the only place that decides whether a game profile is ready for play so that matchmaking and profiles stay consistent.
+
+### E1-4 Team Captain Adds a Player
