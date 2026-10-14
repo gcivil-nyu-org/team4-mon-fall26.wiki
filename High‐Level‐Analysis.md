@@ -3,7 +3,8 @@
 <h2>Overview</h2>
 <p>PlayNYU is a web platform for NYU intramural sports. Verified NYU students keep a persistent player profile, join or request placement on teams, see schedules and athletic facilities on a map, and follow scores and standings across seasons. League Admins configure sports and seasons, schedule matches, and moderate. Team chat, direct messages, and match comments are MLP-priority social features. The system is a single Django application with a PostgreSQL database.</p>
 <h2>Context Diagram</h2>
-<p><img width="2383" height="1169" alt="playnyu_context" src="https://github.com/user-attachments/assets/8eee5e9f-abac-495a-8bf2-ed402baf92ab" /></p>
+<p><img width="2383" height="1169" alt="playnyu_context" src="
+<img width="1914" height="1542" alt="playnyu_context_wiki" src="https://github.com/user-attachments/assets/2ff36fbf-aaba-463d-87b8-3f329f835289" />></p>
 
 <h2>Personas</h2>
 <p>All personas share one User record and role membership. Every verified user is a Casual Player first.</p>
