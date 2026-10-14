@@ -36,9 +36,6 @@ A verified user opens Edit Profile. The server checks that they are signed in an
 
 
 
-<img width="869" height="698" alt="matchmakinguml" src="https://github.com/user-attachments/assets/e28fa19c-f999-4878-8699-34918dc09c87" />
-
-
 A registered user clicks "Find random match," and the client sends a match request to the Matchmaking Service. The service validates the session and asks the Profile Service for the user's game profile, rather than reading the database itself. The Profile Service looks up the game profile in the database and owns the rule for whether it is ready for play, so it checks whether the profile is complete. If it is complete, the Profile Service returns the game profile, Matchmaking adds the user to the matching queue (202), and the client displays a "Searching for match" message. If the profile is missing or incomplete, the Profile Service returns ProfileIncomplete, Matchmaking responds with a 409, and the client displays a message telling the user to create their game profile first, with a link to the Edit Profile page. Solid arrows in the diagram represent requests; dashed arrows represent responses.
 
 
