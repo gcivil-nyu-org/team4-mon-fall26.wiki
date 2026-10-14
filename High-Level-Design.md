@@ -27,7 +27,8 @@ In every diagram, solid arrows represent requests and dashed arrows represent re
 A registered user opens their profile page, and the client requests the profile for the currently signed-in user from the Profile Service. The service validates the session and looks up that user's profile in the database. If a profile exists, the service returns the saved profile data and the client displays it. If no profile exists, the service returns a “Profile not found” response, and the client displays a missing-profile message with an option to create a profile. Solid arrows in the diagram represent requests; dashed arrows represent responses.
 
 ## E1-2 Edit Profile
-<img width="869" height="698" alt="Example_Daiagram" src="https://github.com/user-attachments/assets/072f32f8-e501-4ebc-a8d2-f07530e5a5bd" />
+<img width="2610" height="2085" alt="E1-2-Edit-Profile-Sequence-Diagram" src="https://github.com/user-attachments/assets/aab11431-bfd6-4f33-914d-bef8c3a57118" />
+
 
 A verified user opens Edit Profile. The server checks that they are signed in and own the profile, loads the current values from the database and shows the edit form. The user changes their details and submits. If validation fails, the update is rejected: errors are shown and nothing is saved. The user corrects the values and resubmits. When validation passes, the changes are saved in the database and the user is redirected to their profile page, which shows the update. Solid arrows are requests and dashed arrows are responses.
 
