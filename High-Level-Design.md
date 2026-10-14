@@ -40,6 +40,9 @@ A registered user clicks "Find random match," and the client sends a match reque
 
 
 ## E1-4 Team Captain Adds a Player
+<img width="1568" height="734" alt="e1-4-captain-adds-player (1)" src="https://github.com/user-attachments/assets/bda48956-84f8-423c-bf1c-ea4facc9cd41" />
+
+A team captain enters a player’s NYU email on the roster page and clicks “Add player.” The client sends the request to the Team Service, which validates the session and confirms the caller is the team’s captain. The Team Service asks the Profile Service for the verified player, and the Profile Service looks up the player’s profile in the database and returns it. The Team Service saves the roster entry in the database and returns the updated roster, and the client shows the new player on the roster. Solid arrows in the diagram represent requests; dashed arrows represent responses.
 
 ## User Stories
 
@@ -63,3 +66,7 @@ A registered user clicks "Find random match," and the client sends a match reque
 - As a team, I want the Profile Service to be the only place that decides whether a game profile is ready for play so that matchmaking and profiles stay consistent.
 
 ### E1-4 Team Captain Adds a Player
+- As a team captain, I want to add a player to my roster using their NYU email so that I can build my team.
+- As a team captain, I want to see the player on my roster right after adding them so that I know it worked.
+- As a team, I want only the team’s captain to be able to add players so that rosters cannot be changed by other users.
+
