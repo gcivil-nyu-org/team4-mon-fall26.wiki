@@ -1,7 +1,6 @@
 # High Level Design: E1 Register, Verify & Manage Profiles
 
 ## Context
-## Context
 
 PlayNYU is a web platform for NYU intramural sports, built as a single Django application. This design covers Epic E1 (Accounts, Verification & Profiles), which every other epic depends on, because users must be verified and have a profile before they can join teams or play matches. The flows below show how a user registers and verifies with an NYU email, views and edits a profile, how matchmaking checks a player's game profile, and how a team captain adds a player.
 
